@@ -1,4 +1,4 @@
-module chrome-multi
+module browser-multi
 
 go 1.23
 
